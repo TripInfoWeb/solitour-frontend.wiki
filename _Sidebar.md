@@ -11,7 +11,7 @@
   <summary>🎯프로젝트 규칙</summary>
 
   - [☑️코드 컨벤션](https://github.com/TripInfoWeb/solitour-frontend/wiki/%E2%98%91%EF%B8%8F%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
-  - 📈GitHub Rules
+  - [📈GitHub Rules](https://github.com/TripInfoWeb/solitour-frontend/wiki/%F0%9F%93%88GitHub-Rules)
 
 </details>
 
