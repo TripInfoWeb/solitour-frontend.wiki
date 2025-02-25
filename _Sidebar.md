@@ -28,5 +28,5 @@
 </details>
 
 <details open>
-  <summary>⚠️트러블슈팅</summary>
+  <summary>🔑트러블슈팅 해결 경험</summary>
 </details>
