@@ -25,7 +25,7 @@
 <details open>
   <summary>✏️개발 기록</summary>
 
-  - [🧱Presentational & Container Components 패턴](https://github.com/TripInfoWeb/solitour-frontend/wiki/%F0%9F%A7%B1Presentational-&-Container-Components-%ED%8C%A8%ED%84%B4)
+  - [🧱(리팩토링 전) Presentational & Container Components 패턴](https://github.com/TripInfoWeb/solitour-frontend/wiki/%F0%9F%A7%B1(%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%EC%A0%84)-Presentational-&-Container-Components-%ED%8C%A8%ED%84%B4)
 
 </details>
 
