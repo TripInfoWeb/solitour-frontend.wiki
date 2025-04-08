@@ -27,6 +27,7 @@
 
   - [🧱(리팩토링 전) Presentational & Container Components 패턴](https://github.com/TripInfoWeb/solitour-frontend/wiki/%F0%9F%A7%B1(%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%EC%A0%84)-Presentational-&-Container-Components-%ED%8C%A8%ED%84%B4)
   - [🧱(리팩토링 후) Presentational & Container Components 패턴을 제거한 이유](https://github.com/TripInfoWeb/solitour-frontend/wiki/%F0%9F%A7%B1(%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%ED%9B%84)-Presentational-&-Container-Components-%ED%8C%A8%ED%84%B4%EC%9D%84-%EC%A0%9C%EA%B1%B0%ED%95%9C-%EC%9D%B4%EC%9C%A0)
+  - [📘Next.js 프로젝트에 FSD 아키텍처 적용하기](https://hyunjinno.github.io/posts/fsd-example-nextjs/)
 
 </details>
 
