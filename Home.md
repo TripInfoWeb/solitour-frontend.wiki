@@ -1,6 +1,6 @@
 <h1>Solitour - 새로운 나를 찾는 여행</h1>
 
-![394534337-e65f5376-ecf0-4b69-aab0-df5920130856](https://github.com/user-attachments/assets/806b95bd-ab25-462c-adde-e292e36a4754)
+![image](https://github.com/user-attachments/assets/4a434355-af92-481c-9af2-a114145b5733)
 
 > 배포 링크 <br/> **https://www.solitourist.com**
 
