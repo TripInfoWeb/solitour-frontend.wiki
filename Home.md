@@ -160,13 +160,27 @@
 
 ### 여행일기 목록 조회
 
+![여행일기목록](https://github.com/user-attachments/assets/06c0cfac-b7cf-4c99-af3a-8ddce32332ff)
+
+- 자신이 작성한 여행일기 목록을 조회할 수 있습니다.
+- 여행일기를 카드 형식으로 표시합니다.
+
 <br />
 
 ### 여행일기 상세 조회
 
+![여행일기상세조회](https://github.com/user-attachments/assets/fcdc25b6-704c-47c7-b992-beb618f48164)
+
+- 자신이 작성한 여행일기 내용을 상세하게 확인할 수 있습니다.
+
 <br />
 
 ### 여행일기 생성
+
+![여행일기생성](https://github.com/user-attachments/assets/6aba0fa8-3486-4706-8541-a455476e3582)
+
+- 제목, 날짜, 장소, 기분, 내용을 입력하여 여행일기를 작성할 수 있습니다.
+- 업로드할 수 있는 이미지 개수에는 제한이 없습니다.
 
 <br />
 
