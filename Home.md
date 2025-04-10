@@ -4,7 +4,7 @@
 
 > 배포 링크 <br/> **https://www.solitourist.com**
 
-<br/>
+<br />
 
 <div align="center">
    <a href="https://github.com/TripInfoWeb/solitour-frontend/wiki" target="_blank"><img src="https://img.shields.io/badge/GitHub%20Wiki-181717?logo=github&logoColor=white"></a>
@@ -31,6 +31,8 @@
   - [로그인](#로그인)
   - [마이페이지](#마이페이지)
   - [고객지원](#고객지원)
+- [✏️ 개발 기록](#️-개발-기록)
+- [🔑 트러블슈팅 해결 경험](#-트러블슈팅-해결-경험)
 - [🏛️️ 아키텍처](#️️-아키텍처)
 - [📚 기술스택](#-기술스택)
 - [👤 팀원 소개](#-팀원-소개)
@@ -181,6 +183,26 @@
 
 <br/>
 <br/>
+
+## ✏️ 개발 기록
+
+| 제목                                                                                                                                                                                                                                                                                                              | 핵심 키워드             |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------- |
+| [🧱(리팩토링 전) Presentational & Container Components 패턴](<https://github.com/TripInfoWeb/solitour-frontend/wiki/%F0%9F%A7%B1(%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%EC%A0%84)-Presentational-&-Container-Components-%ED%8C%A8%ED%84%B4>)                                                                       | `FE Architecture`       |
+| [🧱(리팩토링 후) Presentational & Container Components 패턴을 제거한 이유](<https://github.com/TripInfoWeb/solitour-frontend/wiki/%F0%9F%A7%B1(%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%ED%9B%84)-Presentational-&-Container-Components-%ED%8C%A8%ED%84%B4%EC%9D%84-%EC%A0%9C%EA%B1%B0%ED%95%9C-%EC%9D%B4%EC%9C%A0>) | `FE Architecture`       |
+| [📘Next.js 프로젝트에 FSD 아키텍처 적용하기](https://hyunjinno.github.io/posts/fsd-example-nextjs/)                                                                                                                                                                                                               | `FE Architecture` `FSD` |
+
+<br />
+<br />
+
+## 🔑 트러블슈팅 해결 경험
+
+| 제목 | 핵심 키워드 |
+| ---- | ----------- |
+| ?    | ?           |
+
+<br />
+<br />
 
 ## 🏛️️ 아키텍처
 
