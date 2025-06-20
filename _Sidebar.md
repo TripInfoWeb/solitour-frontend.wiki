@@ -47,7 +47,3 @@
   - [🚀organization repository에서 vercel에 배포하는 방법](https://blog.ssssksss.xyz/blog/652)
 
 </details>
-
-<details open>
-  <summary>🔑트러블슈팅 해결 경험</summary>
-</details>
